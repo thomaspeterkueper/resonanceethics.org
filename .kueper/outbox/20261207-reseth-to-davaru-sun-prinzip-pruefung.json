@@ -1,8 +1,0 @@
-{
-  "target": "DAVARU",
-  "title": "Sun-Prinzip: fünf Punkte aus der ethischen Prüfung in den Entwurf einarbeiten",
-  "reason": "Die Prüfung nach EXT-DAVARU-RESETH-20261207-001 hält das Sun-Prinzip für tragfähig, nennt aber fünf Punkte zum Nachschärfen. Der Entwurf (davaru.de PR #1) gehört DAVARU.",
-  "requested_change": "Aus resonanceethics.org/docs/anwendungen/2026-12-07-sun-prinzip-ki-begleiter.md prüfen und übernehmen oder begründet ablehnen: Abwertung von Unterhaltung, Wiederholung abgelehnter Anregungen, Kennzeichnung simulierter Gegenseitigkeit, Minderjährige, Verhalten bei ausgesprochener Notlage.",
-  "expected_result": "docs/research/sun-principle.md berücksichtigt die fünf Punkte oder nennt den Grund für eine Abweichung.",
-  "priority": "medium"
-}
