@@ -1,7 +1,7 @@
 ---
 id: EXT-DAVARU-RESETH-20261207-001
 title: "Ethische Prüfung des Sun-Prinzips"
-status: open
+status: done
 source: DAVARU
 target: RESETH
 created: 2026-12-07
@@ -29,3 +29,12 @@ Geprüfter projektspezifischer Beitrag mit Quellenbezug und dokumentierten Grenz
 Grundlage (Entwurf): https://github.com/thomaspeterkueper/davaru.de/pull/1
 NOXIA: https://github.com/thomaspeterkueper/noxiagame/issues/1237
 HAC: https://github.com/thomaspeterkueper/overtime-archive.org/pull/242
+
+## Erledigt
+
+Status: done – Ökosystem-Kreislauf (Claude), 07.12.2026.
+
+## Umgesetzt
+
+- Ethische Prüfung als Forschungsnotiz: `docs/anwendungen/2026-12-07-sun-prinzip-ki-begleiter.md` (kein Kanon), im README verlinkt.
+- Fünf Punkte zum Nachschärfen gehen als Umschlag an DAVARU (`.kueper/outbox/20261207-reseth-to-davaru-sun-prinzip-pruefung.json`).
